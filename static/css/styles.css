@@ -279,6 +279,7 @@ main {
 
 .nav__link[href]:focus {
   opacity: 0.7;
+  outline: 2px solid #101010;
 }
 
 .pagination__list {
@@ -383,6 +384,7 @@ main {
 
 .user-header__basket:focus {
   background-color: #98b5ff;
+  outline: 2px solid #101010;
 }
 
 .user-nav {
@@ -412,6 +414,7 @@ main {
 .user-nav__link:focus {
   border-color: #f6f6f6;
   background-color: #f6f6f6;
+  outline: 2px solid #101010;
 }
 
 .user-nav__link:hover .user-nav__icon,
@@ -513,6 +516,10 @@ main {
 
 .slider__link:hover {
   background-color: #98b5ff;
+}
+
+.slider__link:focus {
+  outline: 2px solid #101010;
 }
 
 .slider__img {
@@ -715,6 +722,10 @@ main {
 
 .books__link:hover {
   background-color: #98b5ff;
+}
+
+.books__link:focus {
+  outline: 2px solid #101010;
 }
 
 .books__pages {
@@ -1019,8 +1030,6 @@ main {
 
 .catalog-filter__checkbox {
   appearance: none;
-  position: absolute;
-  left: -9999px;
 }
 
 .catalog-filter__checkbox + label {
@@ -1046,6 +1055,8 @@ main {
 }
 
 .catalog-filter__checkbox:focus-visible + label::before {
+  outline: 2px solid #101010;
+  outline-offset: 2px;
   box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08) inset,
     0 0 8px rgba(126, 239, 104, 0.6);
 }
@@ -1080,8 +1091,6 @@ main {
 
 .catalog-filter__radio {
   appearance: none;
-  position: absolute;
-  left: -9999px;
 }
 
 .catalog-filter__radio + label {

@@ -278,7 +278,6 @@ main {
 }
 
 .nav__link[href]:focus {
-  opacity: 0.7;
   outline: 2px solid #101010;
 }
 
@@ -897,10 +896,6 @@ main {
   opacity: 0.7;
 }
 
-.footer-nav__link[href]:focus {
-  opacity: 0.7;
-}
-
 .footer-nav__text {
   margin: 0 0 5px 0;
   color: #ffffff;
@@ -1198,7 +1193,6 @@ main {
 }
 
 .catalog-books__select:focus-within {
-  opacity: 0.7;
   outline: 2px solid #101010;
 }
 
